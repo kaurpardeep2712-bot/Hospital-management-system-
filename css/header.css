@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    transition: background-color 0.3s;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #1de9b6, #1dc4e9);
+    /* teal to cyan */
+}
+.nav-link{
+    color: white !important;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.nav-link:hover {
+    color: #017e9a !important;
+}
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white !important;
+}
+.dropdown-menu {
+    background-color: #20c997 !important;
+}
+
+.dropdown-item {
+    color: white !important;
+}
+
+.dropdown-item:hover {
+    background-color: #17a589 !important;
+}

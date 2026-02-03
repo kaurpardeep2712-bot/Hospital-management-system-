@@ -1,0 +1,47 @@
+.container form {
+    width: 500px;
+    height: 499px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("../assets/img/page-title.jpg");
+    background-size: cover !important;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+
+.login-header {
+    padding: 20px 0;
+}
+
+.login-header h1 {
+    color: white;
+    font-weight: bold;
+}
+
+.form-section {
+    background-color: #caf7ca;
+    padding: 60px 0;
+}
+
+.primary-shadow {
+    background-color: #e6ffe6;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 123, 255, 0.2);
+    padding: 30px;
+  }
+  
+
+.forgot-password {
+    font-size: 0.9rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+.doctor{
+    padding-top: 150px;
+    height: 400px;
+}

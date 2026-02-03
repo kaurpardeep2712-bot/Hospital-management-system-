@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.img1{
+    background-image: url("https://incare.websitelayout.net/img/banner/slide1.jpg");
+    background-size: cover !important;
+    overflow: hidden !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important; 
+    margin:auto;
+    display: block;
+    height: auto;
+}
+.dctimg{
+    background-image: url("../assets/img/hbg.jpg");
+    background-size: cover !important; 
+    overflow: hidden !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important; 
+}
+.inputtxt{
+    width:100px;
+}
+.card {
+    border-radius: 10px;  /* Smooth rounded corners */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+.card-body {
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+}
+.card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.feature-section{
+    margin-top: -60px;
+}
+.text-attachment1{
+    color:#011971;
+}

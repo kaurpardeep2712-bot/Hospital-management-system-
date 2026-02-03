@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cover-background {
+    background-image: url("../assets/img/page-title.jpg");
+    background-size: cover !important;
+    height: 400px;
+}
+.service {
+    padding-top: 250px;
+    color: white;
+    margin-left: 53px;
+}
+
+.appoint {
+    padding-top: 130px;
+    margin-left: 400px;
+    font-size: larger;
+}
+
+.img2 {
+    box-sizing: border-box;
+    background-image: url("../assets/img/bg-06.jpg");
+    /* background-size: cover;
+    background-attachment: fixed;
+    overflow: hidden !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important; */
+    width: 99vw;
+    height: 500px;
+}

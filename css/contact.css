@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.img4 {
+    background-image: url("../assets/img/page-title.jpg");
+    background-size: cover !important;
+    height: 400px;
+}
+.contact {
+    padding-top: 300px;
+    color: white;
+    margin-left: 53px;
+}
+
+.footer-list-style1 {
+    margin: 0;
+    padding: 0;
+}
+
+.opening-hours-box {
+    background-color: #0B1E3C;
+    /* Dark blue background */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 237px;
+}
+.opening-hours-box h4 {
+    font-weight: bold;
+}
+
+.opening-hours-box .time-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+}
+
+.opening-hours-box .time-row:last-child {
+    border-bottom: none;
+}
+.contact-info {
+    font-size: 16px;
+    color: #555;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.contact-item i {
+    font-size: 24px;
+    color: #36B6A7; /* Custom icon color */
+}
