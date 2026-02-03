@@ -202,14 +202,10 @@ The Hospital Management System is a complete web-based solution designed to auto
 
 ---
 
-## 14. Developer Details
+## 14. 🙋‍♀️ Author
 
-**Project Title:** Hospital Management System
-**Course:** Master of Computer Applications (MCA)
-**Project Type:** Final Year Project
-**Author Name**: Pardeep Kaur
-*Email*: kaurpardeep2712@gmail.com
-*LinkedIn*: www.linkedin.com/in/pardeep-devgan-508013347
+👩‍💻 Pardeep Kaur
+MCA Final Year Student
+🌐 LinkedIn | 📧 kaurpardeep2712@gmail.com
 ---
-
-*This project is developed for academic purposes.*
+This project is developed for academic purposes.
